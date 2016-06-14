@@ -1,4 +1,4 @@
-*Filters listed in alphabetical order.*
+Filters listed in alphabetical order. Everything's on one page to make it easier for me, just hit Cmd+F or Ctrl+F to search this page for your desired filter.
 
 ---
 
