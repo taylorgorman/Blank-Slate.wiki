@@ -3,7 +3,7 @@
 ---
 
 ##### `bs_description(  )`  
-**Source file:** [plugins/blank-slate/theme/meta.php](../blob/master/plugins/blank-slate/theme/meta.php)
+**Source file:** [plugins/blank-slate/theme/meta.php](../blob/master/plugins/blank-slate/theme/meta.php#L26)
 
 ---
 
