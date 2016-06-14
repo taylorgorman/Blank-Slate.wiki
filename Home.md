@@ -1,6 +1,6 @@
 ## Table of Contents
 
-Putting every function and filter in the Readme became cumbersome, so I moved it here. This wiki is still a work in progress. Here's what's in the pages.
+Putting every function and filter in the Readme became cumbersome, so I moved it here. This wiki is still a work in progress.
 
 ### [Functions](Functions)
 
