@@ -3,19 +3,19 @@
 ---
 
 ##### `bs_description(  )`  
-**Source file:** [plugins/blank-slate/theme/meta.php](../blob/master/plugins/blank-slate/theme/meta.php#L26)
+**Source file:** [plugins/blank-slate/theme/meta.php](../blob/master/plugins/blank-slate/theme/meta.php#L30)
 
 ---
 
 ##### `bs_list_contextually( string|array $args )`  
-**Source file:** [plugins/blank-slate/functions/bs_list_contextually.php](../blob/master/plugins/blank-slate/functions/bs_list_contextually.php)
+**Source file:** [plugins/blank-slate/functions/bs_list_contextually.php](../blob/master/plugins/blank-slate/functions/bs_list_contextually.php#L7)
 
 `$args` *(string|array) (optional)*
 
 ---
 
 ##### `bs_nav_menu( string $menu_name, string|array $args )`  
-**Source file:** [plugins/blank-slate/functions/bs_nav_menu.php](../blob/master/plugins/blank-slate/functions/bs_nav_menu.php)
+**Source file:** [plugins/blank-slate/functions/bs_nav_menu.php](../blob/master/plugins/blank-slate/functions/bs_nav_menu.php#L8)
 
 `$menu_name` *(string) (required)*  
 `$args` *(string|array) (optional)*
@@ -23,7 +23,7 @@
 ---
 
 ##### `bs_register_post_type( string|array $args )`  
-**Source file:** [plugins/blank-slate/abstract/post-type.php](../blob/master/plugins/blank-slate/abstract/post-type.php)
+**Source file:** [plugins/blank-slate/abstraction/post-type.php](../blob/master/plugins/blank-slate/abstraction/post-type.php#L5)
 
 `$args` *(string|array) (required)*
 
@@ -50,9 +50,9 @@ Plugs directly into `register_post_type`'s args parameter. A good way to overrid
 ---
 
 ##### `bs_svg_sprite(  )`  
-**Source file:** [plugins/blank-slate/functions/bs_svg_sprite.php](../blob/master/plugins/blank-slate/functions/bs_svg_sprite.php)
+**Source file:** [plugins/blank-slate/functions/bs_svg_sprite.php](../blob/master/plugins/blank-slate/functions/bs_svg_sprite.php#L9)
 
 ---
 
 ##### `lia2a(  )`  
-**Source file:** [plugins/blank-slate/functions/bs_nav_menu.php](../blob/master/plugins/blank-slate/functions/bs_nav_menu.php)
+**Source file:** [plugins/blank-slate/functions/bs_nav_menu.php](../blob/master/plugins/blank-slate/functions/bs_nav_menu.php#45)
