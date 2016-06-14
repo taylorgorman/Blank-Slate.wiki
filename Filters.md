@@ -17,4 +17,4 @@
 ---
 
 ##### `apply_filters( 'bs_description', string $description’ )`  
-**Source file:** [plugins/blank-slate/functions/meta.php](../blob/master/plugins/blank-slate/functions/meta.php#L18)
+**Source file:** [plugins/blank-slate/theme/meta.php](../blob/master/plugins/blank-slate/theme/meta.php#L40)
