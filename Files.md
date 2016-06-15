@@ -1,4 +1,4 @@
-Files listed in the order they're `require_once`'d.
+Files listed in the order they're `require_once`'d. Everything's on one page to make it easier for me, just hit Cmd+F or Ctrl+F to search this page for your desired file.
 
 ---
 
