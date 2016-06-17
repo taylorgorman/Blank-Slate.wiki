@@ -1,5 +1,9 @@
 ##### plugins/blank-slate
 
+- body_class
+    - posttype-name
+    - taxonomy-term
+- Change layouts to a taxonomy added to every applicable post type. The above body_class change will do the rest and the UI will be built in.
 - Put custom fields back. Can use this if not ACF.
 - Move Excerpt box above Content
 - Add to Blank Slate Settings screen
