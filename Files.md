@@ -63,11 +63,12 @@ Files listed in the order they're `require_once`'d. Everything's on one page to 
 
 #### [plugins/blank-slate/admin/bar.php](plugins/blank-slate/admin/bar.php)
 
--
+- Filter `show_admin_bar` to hide admin bar on front-end.
 
 #### [plugins/blank-slate/admin/menu.php](plugins/blank-slate/admin/menu.php)
 
--
+- Add action to `admin_menu` to move Media under all the post types.
+- Add action to `admin_menu` to remove editor menu pages.
 
 #### [plugins/blank-slate/admin/tinymce.php](plugins/blank-slate/admin/tinymce.php)
 
