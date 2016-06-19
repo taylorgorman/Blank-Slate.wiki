@@ -76,6 +76,14 @@ Files listed in the order they're `require_once`'d. Everything's on one page to 
 
 -
 
+#### [plugins/blank-slate/admin/featured-icon.php](plugins/blank-slate/admin/featured-icon.php)
+
+-
+
+#### [plugins/blank-slate/admin/dashboard-widgets.php](plugins/blank-slate/admin/dashboard-widgets.php)
+
+- Filters `wp_dashboard_setup` to remove WordPress News widget.
+
 #### [plugins/blank-slate/admin/media.php](plugins/blank-slate/admin/media.php)
 
 -
@@ -90,22 +98,6 @@ Files listed in the order they're `require_once`'d. Everything's on one page to 
 -
 
 #### [plugins/blank-slate/admin/settings-contact.php](plugins/blank-slate/admin/settings-contact.php)
-
--
-
-#### [plugins/blank-slate/admin/featured-icon.php](plugins/blank-slate/admin/featured-icon.php)
-
--
-
-#### [plugins/blank-slate/dashboard/general.php](plugins/blank-slate/dashboard/general.php)
-
--
-
-#### [plugins/blank-slate/dashboard/dashboard-widget.php](plugins/blank-slate/dashboard/dashboard-widget.php)
-
--
-
-#### [plugins/blank-slate/dashboard/right-now.php](plugins/blank-slate/dashboard/right-now.php)
 
 -
 
