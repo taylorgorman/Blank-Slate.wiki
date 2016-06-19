@@ -58,7 +58,8 @@ Files listed in the order they're `require_once`'d. Everything's on one page to 
 
 #### [plugins/blank-slate/admin/general.php](plugins/blank-slate/admin/general.php)
 
--
+- Add action to `after_setup_theme` to prevent users that can't update core from seeing update notice.
+- Add action to `admin_enqueue_scripts` to enqueue admin styles and scripts.
 
 #### [plugins/blank-slate/admin/bar.php](plugins/blank-slate/admin/bar.php)
 
