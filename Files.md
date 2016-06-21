@@ -58,21 +58,22 @@ Files listed in the order they're `require_once`'d. Everything's on one page to 
 
 #### [plugins/blank-slate/admin/general.php](plugins/blank-slate/admin/general.php)
 
-- Add action to `after_setup_theme` to prevent users that can't update core from seeing update notice.
-- Add action to `admin_enqueue_scripts` to enqueue admin styles and scripts.
+- Adds action to `after_setup_theme` to prevent users that can't update core from seeing update notice.
+- Adds action to `admin_enqueue_scripts` to enqueue admin styles and scripts.
 
 #### [plugins/blank-slate/admin/bar.php](plugins/blank-slate/admin/bar.php)
 
-- Filter `show_admin_bar` to hide admin bar on front-end.
+- Filters `show_admin_bar` to hide admin bar on front-end.
 
 #### [plugins/blank-slate/admin/menu.php](plugins/blank-slate/admin/menu.php)
 
-- Add action to `admin_menu` to move Media under all the post types.
-- Add action to `admin_menu` to remove editor menu pages.
+- Adds action to `admin_menu` to move Media under all the post types.
+- Adds action to `admin_menu` to remove editor menu pages.
 
 #### [plugins/blank-slate/admin/tinymce.php](plugins/blank-slate/admin/tinymce.php)
 
--
+- Adds action to `admin_init` to add TinyMCE stylesheet.
+- Filter `bs_editor_style` to modify.
 
 #### [plugins/blank-slate/admin/new-user-email.php](plugins/blank-slate/admin/new-user-email.php)
 
