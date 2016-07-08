@@ -1,5 +1,6 @@
 ##### plugins/blank-slate
 
+- Add hash field to advanced menu properties. Append hash to URL. If URL == current page, do not print URL.
 - body_class
     - posttype-name
     - taxonomy-term
