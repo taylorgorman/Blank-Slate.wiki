@@ -1,8 +1,8 @@
 ##### plugins/blank-slate
 
-- [plugins/blank-slate/admin/admin_fields.php](../blob/master/plugins/blank-slate/admin/admin_fields.php)
+- [plugins/blank-slate/admin/admin_fields.php](../blob/master/plugins/blank-slate/admin/admin_fields.php)  
 make completely flexible for any use.
-- [plugins/blank-slate/admin/settings-contact.php](../blob/master/plugins/blank-slate/admin/settings-contact.php)
+- [plugins/blank-slate/admin/settings-contact.php](../blob/master/plugins/blank-slate/admin/settings-contact.php)  
 update to accommodate admin_fields() changes.
 - Add hash field to advanced menu properties. Append hash to URL. If URL == current page, do not print URL.
 - body_class
