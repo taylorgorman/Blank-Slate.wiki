@@ -1,14 +1,17 @@
 ##### plugins/blank-slate
 
-- [plugins/blank-slate/admin/admin_fields.php](../blob/master/plugins/blank-slate/admin/admin_fields.php)  
-make completely flexible for any use.
 - [plugins/blank-slate/admin/settings-contact.php](../blob/master/plugins/blank-slate/admin/settings-contact.php)  
-update to accommodate admin_fields() changes.
-- Add hash field to advanced menu properties. Append hash to URL. If URL == current page, do not print URL.
-- body_class
-    - posttype-name
-    - taxonomy-term
-- Change layouts to a taxonomy added to every applicable post type. The above body_class change will do the rest and the UI will be built in.
+Remove social networks and use something in Jetpack instead?
+- [plugins/blank-slate/admin/admin_fields.php](../blob/master/plugins/blank-slate/admin/admin_fields.php)  
+Make completely flexible for any use.
+- [plugins/blank-slate/admin/settings-contact.php](../blob/master/plugins/blank-slate/admin/settings-contact.php)  
+Update to accommodate admin_fields() changes.
+- [plugins/blank-slate/admin/nav-menus.php](../blob/master/plugins/blank-slate/admin/nav-menus.php)  
+Add hash field to advanced menu properties. Append hash to URL. If URL == current page, do not print URL.
+- [plugins/blank-slate/theme/body_class.php](../blob/master/plugins/blank-slate/theme/body_class.php)  
+Add posttype-name and taxonomy-term to body_class.
+- [plugins/blank-slate/admin/layouts.php](../blob/master/plugins/blank-slate/admin/layouts.php)  
+Change layouts to a taxonomy added to every applicable post type. The above body_class change will do the rest and the UI will be built in.
 - Put custom fields back. Can use this if not ACF.
 - Move Excerpt box above Content
 - Add to Blank Slate Settings screen
