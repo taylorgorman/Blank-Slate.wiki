@@ -1,5 +1,7 @@
 ##### plugins/blank-slate
 
+- [plugins/blank-slate/admin/settings-blank-slate.php](../blob/master/plugins/blank-slate/admin/settings-blank-slate.php)  
+name="blank_slate_settings[format]" value="gallery"
 - [plugins/blank-slate/admin/layouts.php](../blob/master/plugins/blank-slate/admin/layouts.php)  
 Problem with get_post_types(). Blank Slate is first plugin called, so it can't catch post types created by other plugins. Like Jetpack.
 - [plugins/blank-slate/admin/settings-contact.php](../blob/master/plugins/blank-slate/admin/settings-contact.php)  
