@@ -16,11 +16,7 @@ Add hash field to advanced menu properties. Append hash to URL. If URL == curren
 Add posttype-name and taxonomy-term to body_class.
 - [plugins/blank-slate/admin/layouts.php](../blob/master/plugins/blank-slate/admin/layouts.php)  
 Change layouts to a taxonomy added to every applicable post type. The above body_class change will do the rest and the UI will be built in.
-- Put custom fields back. Can use this if not ACF.
 - Move Excerpt box above Content
-- Add to Blank Slate Settings screen
-    - Toggle Post Formats
-    - Toggle scheduled post types
 - Post Formats Meta
     - Load according to post format, then listen to post format radiobox changing to switch out without waiting for save.
     - Link: Source URL, Source Name
